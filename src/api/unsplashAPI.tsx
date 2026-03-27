@@ -1,6 +1,6 @@
 const BASE_URL = 'https://api.unsplash.com/search/photos'
 const ACCESS_KEY = import.meta.env.VITE_UNSPLASH_ACCESS_KEY
-const PER_PAGE = 12
+const PER_PAGE = 13
 
 export type UnsplashImage = {
   id: string
