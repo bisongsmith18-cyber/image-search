@@ -1,0 +1,76 @@
+:root {
+  --bg: #fffaf5;
+  --surface: rgba(255, 255, 255, 0.88);
+  --text: #5e5a59;
+  --text-h: #1f1a18;
+  --border: rgba(66, 45, 33, 0.12);
+  --accent: #d65a2d;
+  --shadow:
+    0 16px 40px rgba(76, 52, 40, 0.08),
+    0 6px 18px rgba(76, 52, 40, 0.05);
+  --sans:
+    'Manrope', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont,
+    sans-serif;
+
+  font-family: var(--sans);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(255, 191, 128, 0.38), transparent 34%),
+    linear-gradient(180deg, #fff7ef 0%, #fffaf5 52%, #fff4eb 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body,
+button,
+input {
+  font: inherit;
+}
+
+button,
+input {
+  appearance: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+h1 {
+  margin-bottom: 18px;
+  color: var(--text-h);
+  font-size: clamp(2.6rem, 6vw, 4.8rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
